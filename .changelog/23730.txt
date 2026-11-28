@@ -1,0 +1,2 @@
+5170.Enhancement
+**ui**: Expose Service.Meta in dashboard URL templates.
